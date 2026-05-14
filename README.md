@@ -6,24 +6,22 @@
 
 Источник данных на диске: `Documents/komanda-1-1-project-cards` — при обновлении карточек скопируйте их сюда и сделайте коммит.
 
-## Публикация на GitHub (репозиторий `Jedi-1.1`)
+## Удалённый репозиторий
 
-Локальный git уже инициализирован в этой папке (`main`, один коммит).
+**Владелец:** [lacriwo](https://github.com/lacriwo)  
+**URL:** https://github.com/lacriwo/Jedi-1.1
 
-1. Авторизуйтесь в CLI: `gh auth login` (или задайте переменную `GH_TOKEN` с правом `repo`).
-2. Создайте репозиторий и отправьте код, подставив **организацию или пользователя** вместо `OWNER`:
+Если `origin` ещё не настроен:
 
-```bash
+```powershell
 cd C:\Users\lacri\Documents\Jedi-1.1
-gh repo create OWNER/Jedi-1.1 --private --source=. --remote=origin --push --description "Jedi 1.1 project cards"
-```
-
-Если репозиторий **уже создан** пустым на GitHub:
-
-```bash
-cd C:\Users\lacri\Documents\Jedi-1.1
-git remote add origin https://github.com/OWNER/Jedi-1.1.git
+git remote add origin https://github.com/lacriwo/Jedi-1.1.git
 git push -u origin main
 ```
 
-Репозиторий `https://github.com/ITAtech-Pro/Jedi-1.1` с этой машины **не найден** (нет доступа или ещё не создан) — используйте актуальный `OWNER` и URL из настроек репозитория на GitHub.
+Если `origin` уже указывал на другой URL:
+
+```powershell
+git remote set-url origin https://github.com/lacriwo/Jedi-1.1.git
+git push -u origin main
+```
