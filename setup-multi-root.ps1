@@ -46,6 +46,6 @@ Pop-Location
 
 Write-Host ""
 Write-Host "Готово. Откройте workspace в Cursor:" -ForegroundColor Green
-Write-Host "  cursor `"$WorkspaceFile`""
+Write-Host ('  cursor "' + $WorkspaceFile + '"')
 Write-Host ""
-Write-Host "Или: File → Open Workspace from File → jedi-itagency.code-workspace"
+Write-Host 'Или в меню Cursor: File - Open Workspace from File - jedi-itagency.code-workspace'
