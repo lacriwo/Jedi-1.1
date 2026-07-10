@@ -4,7 +4,7 @@
 $ErrorActionPreference = "Stop"
 
 $JediPath = "C:\Users\lacri\Documents\Jedi-1.1"
-$WorkspacePath = "D:\Work\05 Work"
+$WorkspacePath = "C:\Users\lacri\Documents\itagency-workspace"
 $WorkspaceFile = Join-Path $JediPath "jedi-itagency.code-workspace"
 $Repo = "ITAtech-Pro/itagency-workspace"
 
