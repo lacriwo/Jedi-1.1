@@ -1,0 +1,7 @@
+{
+  "name": "Jedi-1.1",
+  "install": "if [ -f scripts/mount-kb-readonly.sh ]; then bash scripts/mount-kb-readonly.sh; fi",
+  "repositoryDependencies": [
+    "github.com/ITAtech-Pro/itagency-workspace"
+  ]
+}
